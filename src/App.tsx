@@ -6,7 +6,6 @@ interface Tarea {
   completed: boolean;
 }
 
-import './App.css'
 import { TarjetaInformacion } from './components/TarjetaInformacion';
 import { TarjetaTarea } from './components/TarjetaTarea';
 import { useLocalStorage } from './hook/useLocalStorage';
